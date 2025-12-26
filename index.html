@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechCon 2025</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            color: #444;
+        }
+
+        /* Header - Blue Theme */
+        header {
+            background-color: #0d6efd;
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #1f2933;
+            text-align: center;
+            padding: 12px 0;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        nav a:hover {
+            color: #0d6efd;
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        section {
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 900px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        section h2 {
+            color: #0d6efd;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table th {
+            background-color: #e9f2ff;
+            color: #333;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f9fbff;
+        }
+
+        /* Speaker List */
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin: 12px 0;
+            font-size: 1.1rem;
+        }
+
+        ul li strong {
+            color: #0d6efd;
+        }
+
+        /* Form */
+        form {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        form label {
+            font-weight: 600;
+        }
+
+        form input, form textarea, form button {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0 18px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        form input:focus, form textarea:focus {
+            border-color: #0d6efd;
+            outline: none;
+        }
+
+        form button {
+            background-color: #0d6efd;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #084298;
+        }
+
+        form button:active {
+            background-color: #052c65;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to TechCon 2025</h1>
+    <p>National Level Technology & Career Conference</p>
+</header>
+
+<nav>
+    <a href="#about">About</a> |
+    <a href="#schedule">Schedule</a> |
+    <a href="#speakers">Speakers</a> |
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About the Event</h2>
+    <p>
+        TechCon 2025 is a student-focused technology conference designed to
+        provide insights into modern IT careers, software development,
+        and emerging technologies through expert-led sessions.
+    </p>
+</section>
+
+<section id="schedule">
+    <h2>Event Schedule</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Session / Course</th>
+                <th>Instructor</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>9:00 AM</td>
+                <td>Opening Ceremony & Career Guidance</td>
+                <td>Event Coordinator</td>
+            </tr>
+            <tr>
+                <td>10:30 AM</td>
+                <td>Introduction to Python Programming</td>
+                <td>Ms. Sujeetha</td>
+            </tr>
+            <tr>
+                <td>1:00 PM</td>
+                <td>Lunch Break</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td>2:00 PM</td>
+                <td>Web Development using HTML & CSS</td>
+                <td>Ms.Sindhuja</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="speakers">
+    <h2>Meet the Speakers</h2>
+    <ul>
+        <li><strong>Ms. Sujeetha:</strong> Python Trainer</li>
+        <li><strong>Ms. Sindhuja:</strong> Front-End Web Developer</li>
+        <li><strong>Ms. Jothika:</strong> Software Engineer</li>
+        <li><strong>Ms. Priya:</strong> Career Guidance Expert</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <label>Name</label>
+        <input type="text">
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>Message</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+</body>
+</html>
